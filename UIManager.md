@@ -14,7 +14,7 @@ Main class referenced by the game to manage the screen.
 
 | Method | Description |
 | --- | --- |
-| `OpenScreen` | Opens specified screen. |
+| [OpenScreen](https://github.com/Werefawkes/UIManager/wiki/UIManager.OpenScreen) | Opens specified screen. |
 | `CloseScreen` | Closes specified screen. |
 | `CloseAllScreens` | Closes all open screens. |
 
