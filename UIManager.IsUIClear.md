@@ -5,5 +5,3 @@
 ## Description
 
 Whether or not the UI is currently clear. Useful for disabling functions such as movement when a screen is open.
-
-UIManager
