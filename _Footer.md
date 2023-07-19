@@ -1,1 +1,1 @@
-_[Home](https://github.com/Werefawkes/UIManager/wiki) / [Classes](https://github.com/Werefawkes/UIManager/wiki)_
+_[Home](https://github.com/Werefawkes/UIManager/wiki) / [Classes](https://github.com/Werefawkes/UIManager/wiki#classes)_
