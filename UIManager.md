@@ -8,7 +8,7 @@ Main class referenced by the game to manage the screen.
 
 | Property | Description |
 | --- | --- |
-| IsUIClear | Whether there are any UI screens currently open. |
+| `IsUIClear` | Whether there are any UI screens currently open. |
 
 ## Public Methods
 
