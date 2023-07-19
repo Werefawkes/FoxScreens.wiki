@@ -8,7 +8,7 @@ Main class referenced by the game to manage the heads-up-display.
 
 | Property | Description |
 | --- | --- |
-| [IsUIClear](https://github.com/Werefawkes/UIManager/wiki/UIManager.IsUIClear) | Whether there are any UI screens currently open. |
+| [IsUIClear](https://github.com/Werefawkes/UIManager/wiki/UIManager.IsUIClear) | Whether there are any screens currently open in the HUD. |
 
 ## Public Methods
 
