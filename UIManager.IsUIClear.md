@@ -1,4 +1,4 @@
-# UIManager.IsUIClear
+# [UIManager](https://github.com/Werefawkes/UIManager/wiki/UIManager).IsUIClear
 
 `public bool IsUIClear;`
 
