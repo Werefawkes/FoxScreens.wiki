@@ -2,7 +2,7 @@
 _class / inherits from:Foxthorne.Singleton_
 
 ## Description
-Main class referenced by the game to manage the screen.
+Main class referenced by the game to manage the user interface.
 
 ## Properties
 
