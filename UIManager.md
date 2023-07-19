@@ -1,5 +1,5 @@
 # UIManager
-_class / inherits from:Foxthorne.Singleton_
+_class / Inherits from:Foxthorne.Singleton / Implemented in:Foxthorne.UIManager_
 
 ## Description
 Main class referenced by the game to manage the user interface.
