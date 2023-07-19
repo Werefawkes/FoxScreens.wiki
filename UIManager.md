@@ -12,4 +12,15 @@ Main class referenced by the game to manage the screen.
 
 ## Public Methods
 
+| Method | Description |
+| --- | --- |
+| `OpenScreen` | Opens specified screen. |
+| `CloseScreen` | Closes specified screen. |
+| `CloseAllScreens` | Closes all open screens. |
+
+
 ## Messages
+
+| Message | Description |
+| --- | --- |
+| `OnScreenUpdate` | Called whenever a screen update occurs. |
