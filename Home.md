@@ -1,4 +1,4 @@
-Welcome to the UIManager wiki!
+Welcome to the FoxScreens wiki!
 
 All documentation is experimental and subject to change.
 
